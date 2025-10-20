@@ -1,0 +1,13 @@
+.alkali { background: #ff9999; }
+.alkaline { background: #ffcc99; }
+.transition { background: #ffff99; }
+.post-transition { background: #ccff99; }
+.metalloid { background: #99ff99; }
+.nonmetal { background: #99ffff; }
+.halogen { background: #99ccff; }
+.noble { background: #cc99ff; }
+.lanth { background: #ffb3e6; }
+.actin { background: #ff99cc; }
+TR{
+    background-color: red;
+}
